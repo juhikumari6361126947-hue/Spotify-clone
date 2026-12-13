@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spotify Clone - Music for Everyone</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-top">
+
+                <div class="nav-option active">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+
+            </div>
+
+
+            <!-- Library -->
+
+            <div class="library">
+
+                <div class="library-header">
+
+                    <div class="nav-option">
+                        <i class="fa-solid fa-book"></i>
+                        <a href="#">Your Library</a>
+                    </div>
+
+                    <div class="library-icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="library-box">
+
+                    <div class="library-card">
+
+                        <h4>Create your first playlist</h4>
+
+                        <p>It's easy, we'll help you</p>
+
+                        <button class="badge">
+                            Create playlist
+                        </button>
+
+                    </div>
+
+
+                    <div class="library-card">
+
+                        <h4>Let's find some podcasts to follow</h4>
+
+                        <p>We'll keep you updated on new episodes</p>
+
+                        <button class="badge">
+                            Browse podcasts
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="main-content">
+
+            <!-- Navbar -->
+
+            <nav class="sticky-nav">
+
+                <div class="nav-arrows">
+
+                    <button>
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+
+
+                <div class="nav-buttons">
+
+                    <button class="premium-btn">
+                        Explore Premium
+                    </button>
+
+                    <button class="install-btn">
+                        <i class="fa-solid fa-download"></i>
+                        Install App
+                    </button>
+
+                    <button class="profile-btn">
+                        <i class="fa-solid fa-user"></i>
+                    </button>
+
+                </div>
+
+            </nav>
+
+
+            <!-- ================= CONTENT ================= -->
+
+            <section class="content">
+
+
+                <!-- Trending Songs -->
+
+                <h2>Trending songs</h2>
+
+                <div class="cards-container">
+
+
+                    <div class="card song-card"
+                        data-song="assets/songs/bairan.mp3"
+                        data-title="Bairan"
+                        data-artist="Banjaare"
+                        data-image="assets/images/bairan.webp">
+
+                        <img src="bairan-500x500.webp"
+                            class="card-img"
+                            alt="Bairan">
+
+                        <h3>Bairan</h3>
+
+                        <p>Banjaare</p>
+
+                    </div>
+
+
+                    <div class="card song-card"
+                        data-song="assets/songs/main-balak-tu-mata.mp3"
+                        data-title="Main Balak Tu Mata"
+                        data-artist="Jubin Nautiyal"
+                        data-image="assets/images/main-balak-tu-mata.webp">
+
+                        <img src="main balak tu mata.webp"
+                            class="card-img"
+                            alt="Main Balak Tu Mata">
+
+                        <h3>Main Balak Tu Mata</h3>
+
+                        <p>Jubin Nautiyal, Manan Bhardwaj</p>
+
+                    </div>
+
+
+                    <div class="card song-card"
+                        data-song="assets/songs/chand-dekh-lena.mp3"
+                        data-title="Chand Dekh Lena"
+                        data-artist="Himesh Reshammiya"
+                        data-image="assets/images/chand-dekh-lena.jpg">
+
+                        <img src="chand dekh lena.jpg"
+                            class="card-img"
+                            alt="Chand Dekh Lena">
+
+                        <h3>Chand Dekh Lena</h3>
+
+                        <p>Himesh Reshammiya</p>
+
+                    </div>
+
+
+                    <div class="card song-card"
+                        data-song="assets/songs/pyara-saja.mp3"
+                        data-title="Pyara Saja Hai Tera Dwar"
+                        data-artist="Lakhbir Singh Lakkha"
+                        data-image="assets/images/pyara-saja.webp">
+
+                        <img src="pyara saja.webp"
+                            class="card-img"
+                            alt="Pyara Saja">
+
+                        <h3>Pyara Saja Hai Tera Dwar</h3>
+
+                        <p>Lakhbir Singh Lakkha</p>
+
+                    </div>
+
+
+                    <div class="card song-card"
+                        data-song="assets/songs/sheesha-aakhya.mp3"
+                        data-title="Sheesha Aakhya"
+                        data-artist="Miita Ror"
+                        data-image="assets/images/sheesha-aakhya.jpg">
+
+                        <img src="Sheesha-Aakhya.jpg"
+                            class="card-img"
+                            alt="Sheesha Aakhya">
+
+                        <h3>Sheesha Aakhya</h3>
+
+                        <p>Miita Ror, Sware Verma</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ================= POPULAR ARTISTS ================= -->
+
+                <h2>Popular Artists</h2>
+
+                <div class="artist-container">
+
+
+                    <div class="artist">
+                        <img src="pritam.jpg"
+                            alt="Pritam">
+
+                        <h3>Pritam</h3>
+                        <p>Artist</p>
+                    </div>
+
+
+                    <div class="artist">
+                        <img src="A.R.Rahman.jpg"
+                            alt="A R Rahman">
+
+                        <h3>A.R. Rahman</h3>
+                        <p>Artist</p>
+                    </div>
+
+
+                    <div class="artist">
+                        <img src="OIP copy.jpg"
+                            alt="Arijit Singh">
+
+                        <h3>Arijit Singh</h3>
+                        <p>Artist</p>
+                    </div>
+
+
+                    <div class="artist">
+                        <img src="sachin-jigar copy.webp"
+                            alt="Sachin Jigar">
+
+                        <h3>Sachin-Jigar</h3>
+                        <p>Artist</p>
+                    </div>
+
+
+                    <div class="artist">
+                        <img src="vishal-shekhar.jpg"
+                            alt="Vishal Shekhar">
+
+                        <h3>Vishal-Shekhar</h3>
+                        <p>Artist</p>
+                    </div>
+
+
+                    <div class="artist">
+                        <img src="sonu-nigam.jpg"
+                            alt="Sonu Nigam">
+
+                        <h3>Sonu Nigam</h3>
+                        <p>Artist</p>
+                    </div>
+
+                </div>
+
+
+
+                <!-- ================= ALBUMS ================= -->
+
+                <h2>Popular albums and singles</h2>
+
+                <div class="cards-container">
+
+
+                    <div class="card song-card"
+                        data-song="assets/songs/aashiqui-2.mp3"
+                        data-title="Aashiqui 2"
+                        data-artist="Mithoon, Ankit Tiwari"
+                        data-image="assets/images/aashiqui-2.jpg">
+
+                        <img src="Aashiqui 2 copy.jpg"
+                            class="card-img"
+                            alt="Aashiqui 2">
+
+                        <h3>Aashiqui 2</h3>
+
+                        <p>Mithoon, Ankit Tiwari</p>
+
+                    </div>
+
+
+                    <div class="card song-card"
+                        data-song="assets/songs/yeh-jawaani.mp3"
+                        data-title="Yeh Jawaani"
+                        data-artist="Pritam"
+                        data-image="assets/images/yeh-jawaani.jpg">
+
+                        <img src="yeh jawaani.jpg"
+                            class="card-img"
+                            alt="Yeh Jawaani">
+
+                        <h3>Yeh Jawaani</h3>
+
+                        <p>Pritam</p>
+
+                    </div>
+
+
+                    <div class="card song-card"
+                        data-song="assets/songs/sanam-teri-kasam.mp3"
+                        data-title="Sanam Teri Kasam"
+                        data-artist="Himesh Reshammiya"
+                        data-image="assets/images/sanam-teri-kasam.jpg">
+
+                        <img src="sanam teri kasam.jpg"
+                            class="card-img"
+                            alt="Sanam Teri Kasam">
+
+                        <h3>Sanam Teri Kasam</h3>
+
+                        <p>Himesh Reshammiya</p>
+
+                    </div>
+
+
+                    <div class="card song-card"
+                        data-song="assets/songs/finding-her.mp3"
+                        data-title="Finding Her"
+                        data-artist="Kushagra"
+                        data-image="assets/images/finding.jpg">
+
+                        <img src="finding.jpg"
+                            class="card-img"
+                            alt="Finding Her">
+
+                        <h3>Finding Her</h3>
+
+                        <p>Kushagra, Bharat</p>
+
+                    </div>
+
+
+                    <div class="card song-card"
+                        data-song="assets/songs/raanjhan.mp3"
+                        data-title="Raanjhan"
+                        data-artist="Sachet-Parampara"
+                        data-image="assets/images/raanjhan.jpg">
+
+                        <img src="Raanjhan.jpg"
+                            class="card-img"
+                            alt="Raanjhan">
+
+                        <h3>Raanjhan</h3>
+
+                        <p>Sachet-Parampara</p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ================= CHARTS ================= -->
+
+                <h2>Featured Charts</h2>
+
+                <div class="cards-container">
+
+                    <div class="card">
+
+                        <img src="top 100.jpg"
+                            class="card-img"
+                            alt="Top 100 Global">
+
+                        <h3>Top Songs - Global</h3>
+
+                        <p>
+                            Your weekly update of the most played tracks.
+                        </p>
+
+                    </div>
+
+
+                    <div class="card">
+
+                        <img src="top 100.jpg"
+                            class="card-img"
+                            alt="Top 100 India">
+
+                        <h3>Top 100 - India</h3>
+
+                        <p>
+                            Your weekly update of the most played tracks.
+                        </p>
+
+                    </div>
+
+
+                    <div class="card">
+
+                        <img src="finding.jpg"
+                            class="card-img"
+                            alt="Top 50 Global">
+
+                        <h3>Top 50 - Global</h3>
+
+                        <p>
+                            Your daily update of the most played tracks.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-line"></div>
+
+            </section>
+
+        </main>
+
+
+        <!-- ================= MUSIC PLAYER ================= -->
+
+        <footer class="music-player">
+
+
+            <!-- Album information -->
+
+            <div class="album-info-container">
+
+                <img id="player-image"
+                    src="assets/images/daylight.webp"
+                    class="album-img"
+                    alt="Daylight">
+
+                <div>
+
+                    <h4 id="player-title">
+                        Daylight
+                    </h4>
+
+                    <p id="player-artist">
+                        David Kushner
+                    </p>
+
+                </div>
+
+                <button class="icon-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+
+            <!-- Player -->
+
+            <div class="player">
+
+                <div class="player-controls">
+
+                    <button id="shuffle">
+                        <i class="fa-solid fa-shuffle"></i>
+                    </button>
+
+                    <button id="previous">
+                        <i class="fa-solid fa-backward-step"></i>
+                    </button>
+
+                    <button id="play">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+
+                    <button id="next">
+                        <i class="fa-solid fa-forward-step"></i>
+                    </button>
+
+                    <button id="repeat">
+                        <i class="fa-solid fa-repeat"></i>
+                    </button>
+
+                </div>
+
+
+                <div class="playback-bar">
+
+                    <span id="current-time">
+                        0:00
+                    </span>
+
+                    <input
+                        type="range"
+                        id="progress-bar"
+                        min="0"
+                        max="100"
+                        value="0">
+
+                    <span id="duration">
+                        0:00
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Volume -->
+
+            <div class="volume-control">
+
+                <i class="fa-solid fa-volume-high"></i>
+
+                <input
+                    type="range"
+                    id="volume"
+                    min="0"
+                    max="1"
+                    step="0.01"
+                    value="0.7">
+
+            </div>
+
+        </footer>
+
+    </div>
+
+
+    <!-- Audio -->
+
+    <audio id="audio-player"></audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
